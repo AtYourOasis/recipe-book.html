@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Book</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #a1411d;
+    }
+
+    .toc {
+      background-color: #f7d8b8;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .toc a {
+      text-decoration: none;
+      color: #7a2f12;
+      font-weight: bold;
+    }
+
+    .recipe {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 30px;
+      border: 2px solid #f0c38e;
+      border-radius: 10px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 8px;
+      margin: 10px 0 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+    }
+
+    th, td {
+      border: 1px solid #d8b48a;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f7d8b8;
+    }
+
+    .details {
+      background-color: #fff3e6;
+      padding: 10px 15px;
+      border-left: 4px solid #a1411d;
+      margin: 15px 0;
+    }
+
+    .details ul {
+      margin: 5px 0 0 20px;
+    }
+
+    .source {
+      margin-top: 10px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My Nigerian Recipe Book</h1>
+    <p>A small collection of simple Nigerian dishes with bold flavors and easy steps.</p>
+
+    <nav class="toc">
+      <h2>Table of Contents</h2>
+      <ul>
+        <li><a href="#jollof">Jollof Rice</a></li>
+        <li><a href="#egusi">Egusi Soup</a></li>
+        <li><a href="#suya">Suya Skewers</a></li>
+      </ul>
+    </nav>
+
+    <section class="recipe" id="jollof">
+      <h2>Jollof Rice</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jollof_rice_with_fried_chicken.jpg/640px-Jollof_rice_with_fried_chicken.jpg" alt="Jollof rice served in a plate">
+      <h3>Ingredients</h3>
+      <table>
+        <tr>
+          <th>Ingredient</th>
+          <th>Amount</th>
+        </tr>
+        <tr><td>Rice</td><td>2 cups</td></tr>
+        <tr><td>Tomatoes</td><td>4 medium</td></tr>
+        <tr><td>Onion</td><td>1 large</td></tr>
+        <tr><td>Bell pepper</td><td>2</td></tr>
+        <tr><td>Ground chilli</td><td>1 tablespoon</td></tr>
+        <tr><td>Vegetable oil</td><td>3 tablespoons</td></tr>
+      </table>
+
+      <div class="details">
+        <h3>Recipe Details</h3>
+        <ul>
+          <li>Prep time: 15 minutes</li>
+          <li>Cook time: 35 minutes</li>
+          <li>Servings: 4</li>
+          <li>Difficulty: Easy</li>
+        </ul>
+      </div>
+
+      <h3>Steps</h3>
+      <ol>
+        <li>Blend the tomatoes, onion, and bell pepper into a smooth sauce.</li>
+        <li>Heat the oil in a pot and fry the sauce with chilli until the oil separates.</li>
+        <li>Add the rice and stir well so it gets coated with the sauce.</li>
+        <li>Pour in water, cover, and cook until the rice is soft and tender.</li>
+        <li>Serve warm with chicken, fish, or plantains.</li>
+      </ol>
+      <p class="source">Source: <a href="https://www.allrecipes.com/recipe/275652/nigerian-jollof-rice/" target="_blank" rel="noopener noreferrer">Allrecipes</a></p>
+    </section>
+
+    <section class="recipe" id="egusi">
+      <h2>Egusi Soup</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Egusi_soup_with_eba.jpg/640px-Egusi_soup_with_eba.jpg" alt="Egusi soup served with eba">
+      <h3>Ingredients</h3>
+      <table>
+        <tr>
+          <th>Ingredient</th>
+          <th>Amount</th>
+        </tr>
+        <tr><td>Egusi powder</td><td>2 cups</td></tr>
+        <tr><td>Meat or fish</td><td>300g</td></tr>
+        <tr><td>Onion</td><td>1</td></tr>
+        <tr><td>Spinach</td><td>1 bunch</td></tr>
+        <tr><td>Palm oil</td><td>3 tablespoons</td></tr>
+        <tr><td>Seasoning cubes</td><td>2</td></tr>
+      </table>
+
+      <div class="details">
+        <h3>Recipe Details</h3>
+        <ul>
+          <li>Prep time: 20 minutes</li>
+          <li>Cook time: 30 minutes</li>
+          <li>Servings: 4</li>
+          <li>Difficulty: Easy</li>
+        </ul>
+      </div>
+
+      <h3>Steps</h3>
+      <ol>
+        <li>Boil the meat or fish with onion and seasoning until tender.</li>
+        <li>Stir the egusi powder with a little water to make a thick paste.</li>
+        <li>Heat the palm oil, add the egusi, and fry for a few minutes.</li>
+        <li>Add the cooked meat, water, and seasoning, then simmer.</li>
+        <li>Stir in the spinach at the end and serve with pounded yam or eba.</li>
+      </ol>
+      <p class="source">Source: <a href="https://www.allrecipes.com/recipe/229670/egusi-soup/" target="_blank" rel="noopener noreferrer">Allrecipes</a></p>
+    </section>
+
+    <section class="recipe" id="suya">
+      <h2>Suya Skewers</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Suya.jpg/640px-Suya.jpg" alt="Nigerian suya skewers on a plate">
+      <h3>Ingredients</h3>
+      <table>
+        <tr>
+          <th>Ingredient</th>
+          <th>Amount</th>
+        </tr>
+        <tr><td>Beef or chicken</td><td>500g</td></tr>
+        <tr><td>Ground peanuts</td><td>1/2 cup</td></tr>
+        <tr><td>Suya spice</td><td>2 tablespoons</td></tr>
+        <tr><td>Onion</td><td>1</td></tr>
+        <tr><td>Vegetable oil</td><td>2 tablespoons</td></tr>
+        <tr><td>Salt</td><td>To taste</td></tr>
+      </table>
+
+      <div class="details">
+        <h3>Recipe Details</h3>
+        <ul>
+          <li>Prep time: 15 minutes</li>
+          <li>Cook time: 10 minutes</li>
+          <li>Servings: 4</li>
+          <li>Difficulty: Easy</li>
+        </ul>
+      </div>
+
+      <h3>Steps</h3>
+      <ol>
+        <li>Cut the meat into small strips and season with salt and suya spice.</li>
+        <li>Mix the ground peanuts with a little oil and rub the meat with it.</li>
+        <li>Thread the meat onto skewers and grill or pan-fry until cooked.</li>
+        <li>Serve with sliced onions and extra spice on top.</li>
+        <li>Enjoy while warm with sliced bread or rice.</li>
+      </ol>
+      <p class="source">Source: <a href="https://www.bbcgoodfood.com/recipes/suya" target="_blank" rel="noopener noreferrer">BBC Good Food</a></p>
+    </section>
+  </div>
+</body>
+</html>
